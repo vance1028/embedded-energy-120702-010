@@ -1,0 +1,16 @@
+{
+  "ram": 96,
+  "flash": 64,
+  "page": 16,
+  "regs": {
+    "main": 1,
+    "retained": 1,
+    "voltage": 27,
+    "task": 0,
+    "stage": 0
+  },
+  "clear": [],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 16
+}

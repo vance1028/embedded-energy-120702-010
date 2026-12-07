@@ -1,0 +1,33 @@
+{
+  "energy": {
+    "available": [
+      19,
+      24
+    ],
+    "highPrecisionUnits": 18,
+    "monitorUnits": 11,
+    "saveUnits": 4
+  },
+  "capacitor": {
+    "mv": [
+      2400,
+      2700
+    ],
+    "errorMv": 80,
+    "holdBytes": 16
+  },
+  "tasks": {
+    "calibration": {
+      "references": 2,
+      "requiresSameEpoch": true
+    },
+    "monitor": {
+      "refs": 1,
+      "mayContinue": true
+    }
+  },
+  "wait": {
+    "until": 68,
+    "acceptGap": true
+  }
+}

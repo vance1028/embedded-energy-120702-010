@@ -1,0 +1,108 @@
+{
+  "events": [
+    {
+      "at": 8,
+      "device": "adc",
+      "fields": {
+        "voltageMv": 2690,
+        "range": [
+          2610,
+          2770
+        ]
+      }
+    },
+    {
+      "at": 13,
+      "device": "domain",
+      "fields": {
+        "main": 1,
+        "retained": 1,
+        "epoch": 1
+      }
+    },
+    {
+      "at": 20,
+      "device": "task",
+      "fields": {
+        "id": 31,
+        "stage": 1,
+        "complete": 0
+      }
+    },
+    {
+      "at": 29,
+      "device": "task",
+      "fields": {
+        "id": 31,
+        "stage": 2,
+        "complete": 1
+      }
+    },
+    {
+      "at": 35,
+      "device": "adc",
+      "fields": {
+        "voltageMv": 2450,
+        "range": [
+          2370,
+          2530
+        ]
+      }
+    },
+    {
+      "at": 43,
+      "device": "domain",
+      "fields": {
+        "main": 0,
+        "retained": 1,
+        "epoch": 2
+      }
+    },
+    {
+      "at": 54,
+      "device": "task",
+      "fields": {
+        "id": 32,
+        "stage": 1,
+        "complete": 0
+      }
+    },
+    {
+      "at": 63,
+      "device": "domain",
+      "fields": {
+        "main": 1,
+        "retained": 1,
+        "epoch": 3
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "old",
+      "at": 14,
+      "kind": "monitor",
+      "number": 31
+    },
+    {
+      "id": "precision",
+      "at": 31,
+      "kind": "calibration",
+      "number": 32,
+      "acceptDelay": true
+    },
+    {
+      "id": "monitor",
+      "at": 32,
+      "kind": "monitor",
+      "number": 33,
+      "acceptGap": true
+    },
+    {
+      "id": "next",
+      "at": 58,
+      "kind": "calibration",
+      "number": 34
+    }
+  ]
+}
