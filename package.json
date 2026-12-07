@@ -8,6 +8,7 @@
   "type": "module",
   "scripts": {
     "board": "node bench/board.mjs",
+    "lab": "node bench/run-experiment.mjs",
     "test": "node --test"
   }
 }
